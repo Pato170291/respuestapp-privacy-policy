@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual de Usuario – RespuestApp</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+    nav a:hover, nav a.active {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      color: #fff;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 24px;
+    }
+    .notice {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 20px 0;
+      color: #d1fae5;
+      font-size: 0.95rem;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="privacidad.html">Política de Privacidad</a>
+      <a href="terminos.html">Términos y Condiciones</a>
+      <a href="manual.html" class="active">Manual de Usuario</a>
+    </nav>
+
+    <h1>Manual de Usuario</h1>
+    <div class="updated">Guía oficial de uso &bull; <strong>RespuestApp</strong></div>
+
+    <div class="notice">
+      <strong>Manual en preparación:</strong> Próximamente vas a encontrar acá la guía completa paso a paso para configurar tus respuestas automáticas, planillas de stock y conexiones externas.
+    </div>
+
+    <h2>1. Primeros pasos y permisos</h2>
+    <p>
+      Sección reservada para explicar cómo activar el permiso de notificaciones y encender el asistente automático.
+    </p>
+
+    <h2>2. Creación y edición de reglas</h2>
+    <p>
+      Sección reservada para detallar el uso de palabras clave separadas por coma, coincidencia exacta, contiene y mensaje de bienvenida.
+    </p>
+
+    <h2>3. Catálogo de Stock y API (PRO)</h2>
+    <p>
+      Sección reservada para explicar la descarga e importación de planillas CSV, conexión con Google Sheets y Webhook / API JSON.
+    </p>
+
+    <footer>
+      RespuestApp &bull; Desarrollado por PAFSystems
+    </footer>
+  </div>
+</body>
+</html>
