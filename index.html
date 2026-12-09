@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad – RespuestApp</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+    nav a:hover, nav a.active {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      color: #fff;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a.link {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a.link:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="privacidad.html" class="active">Política de Privacidad</a>
+      <a href="terminos.html">Términos y Condiciones</a>
+      <a href="manual.html">Manual de Usuario</a>
+    </nav>
+
+    <h1>Política de Privacidad</h1>
+    <div class="updated">Última actualización: diciembre de 2026 &bull; Aplicación: <strong>RespuestApp</strong></div>
+
+    <p>
+      <strong>RespuestApp</strong> es una herramienta diseñada para emprendedores, profesionales y comercios que desean automatizar respuestas de atención al cliente. Esta Política de Privacidad explica cómo se tratan los datos dentro de la aplicación.
+    </p>
+
+    <h2>1. Almacenamiento local de información</h2>
+    <p>
+      Las reglas de respuesta, mensajes de bienvenida, horarios, estado del asistente y catálogos importados en formato CSV se almacenan de manera local en el dispositivo del usuario. RespuestApp no vende ni comercializa bases de datos personales ni conversaciones privadas.
+    </p>
+
+    <h2>2. Lectura y respuesta de notificaciones en Android</h2>
+    <p>
+      Para responder automáticamente a mensajes entrantes, la aplicación solicita el permiso de <strong>Acceso a notificaciones</strong> de Android otorgado de forma explícita por el usuario. El contenido de las notificaciones entrantes se procesa exclusivamente en tiempo real dentro del dispositivo para evaluar las reglas configuradas y enviar la respuesta correspondiente.
+    </p>
+
+    <h2>3. Fuentes externas y APIs configuradas por el usuario</h2>
+    <p>
+      Si el usuario decide conectar una planilla externa (como Google Sheets) o un endpoint <strong>Webhook / API</strong> propio para consultar precios, stock o turnos en vivo, los parámetros de búsqueda necesarios se envían únicamente hacia la dirección URL configurada por el propio usuario y bajo su administración.
+    </p>
+
+    <h2>4. Seguridad y control del usuario</h2>
+    <ul>
+      <li>El usuario puede activar o pausar el servicio automático en cualquier momento desde la aplicación.</li>
+      <li>El usuario puede eliminar sus reglas, planillas cargadas o revocar los permisos desde los ajustes de Android cuando lo desee.</li>
+    </ul>
+
+    <h2>5. Contacto</h2>
+    <p>
+      Ante cualquier consulta sobre privacidad, soporte técnico o funcionamiento de RespuestApp, podés comunicarte a través de: <a class="link" href="mailto:patomardel7@gmail.com">patomardel7@gmail.com</a>.
+    </p>
+
+    <footer>
+      RespuestApp &bull; Desarrollado por PAFSystems
+    </footer>
+  </div>
+</body>
+</html>
