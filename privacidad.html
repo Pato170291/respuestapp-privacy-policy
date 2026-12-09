@@ -48,7 +48,6 @@
       transition: 0.2s;
     }
     nav a:hover, nav a.active {
-      color: #fff;
       background: rgba(16, 185, 129, 0.15);
       color: var(--accent);
     }
@@ -114,4 +113,28 @@
 
     <h2>2. Lectura y respuesta de notificaciones en Android</h2>
     <p>
-      Para responder automáticamente a mensajes entrantes, la aplicación solicita el permiso de
+      Para responder automáticamente a mensajes entrantes, la aplicación solicita el permiso de <strong>Acceso a notificaciones</strong> de Android otorgado de forma explícita por el usuario. El contenido de las notificaciones entrantes se procesa exclusivamente en tiempo real dentro del dispositivo para evaluar las reglas configuradas y enviar la respuesta correspondiente.
+    </p>
+
+    <h2>3. Fuentes externas y APIs configuradas por el usuario</h2>
+    <p>
+      Si el usuario decide conectar una planilla externa (como Google Sheets) o un endpoint <strong>Webhook / API</strong> propio para consultar precios, stock o turnos en vivo, los parámetros de búsqueda necesarios se envían únicamente hacia la dirección URL configurada por el propio usuario y bajo su administración.
+    </p>
+
+    <h2>4. Seguridad y control del usuario</h2>
+    <ul>
+      <li>El usuario puede activar o pausar el servicio automático en cualquier momento desde la aplicación.</li>
+      <li>El usuario puede eliminar sus reglas, planillas cargadas o revocar los permisos desde los ajustes de Android cuando lo desee.</li>
+    </ul>
+
+    <h2>5. Contacto</h2>
+    <p>
+      Ante cualquier consulta sobre privacidad, soporte técnico o funcionamiento de RespuestApp, podés comunicarte a través de: <a class="link" href="mailto:patomardel7@gmail.com">patomardel7@gmail.com</a>.
+    </p>
+
+    <footer>
+      RespuestApp &bull; Desarrollado por PAFSystems
+    </footer>
+  </div>
+</body>
+</html>
